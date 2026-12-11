@@ -1,3 +1,5 @@
+<img src="Notitas.svg" alt="Icono de Notitas" width="96">
+
 # Notitas
 
 Notas adhesivas para el escritorio de Windows.
