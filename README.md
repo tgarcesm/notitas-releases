@@ -1,4 +1,4 @@
-<img src="Notitas.svg" alt="Icono de Notitas" width="96">
+<img src="Notitas.png" alt="Icono de Notitas" width="96">
 
 # Notitas
 
